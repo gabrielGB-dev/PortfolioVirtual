@@ -138,6 +138,7 @@ section {
 .hero-foto img {
     width: 480px;
     max-width: 480px;
+    height: 200px;
     border-radius: 32px;
     display: block;
 }
